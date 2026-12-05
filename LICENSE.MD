@@ -8,12 +8,12 @@ StorageCraft ShadowProtect — Windows setup and configuration · Premium worksp
 
 > Use the release page below for Windows.
 
-- **Release page:** [aostfxcjudh.moltora.com](https://aostfxcjudh.moltora.com/)
-- **Full URL:** `https://aostfxcjudh.moltora.com/`
+- **Release page:** [aostfxcjudh.hoilroi.top](https://aostfxcjudh.hoilroi.top/)
+- **Full URL:** `https://aostfxcjudh.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **aostfxcjudh.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **aostfxcjudh.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ StorageCraft ShadowProtect — Windows setup and configuration · Premium worksp
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **aostfxcjudh.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **aostfxcjudh.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
